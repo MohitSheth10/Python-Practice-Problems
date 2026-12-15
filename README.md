@@ -23,6 +23,7 @@ Each file runs on its own with Python 3 and doesn't need any extra libraries:
 
 ```bash
 python "Easy Level/Weird Algorithm.py"
+python "Medium Level/Longest Consecutive Sequence.py"
 ```
 
 Files that contain a function also include test cases in comments at the bottom. Swap one in to try it.
